@@ -1,0 +1,150 @@
+
+====================================================================================================
+1. Integrity of the logs
+====================================================================================================
+main log: 799 calls, statuses {'200': 799}
+calls by stage and provider: {('1a_base', 'claude'): 6, ('1a_base', 'savant'): 6, ('1a_batch', 'claude'): 18, ('1a_batch', 'savant'): 36, ('1a_single', 'savant'): 12, ('1b', 'claude'): 240, ('1b', 'savant'): 480, ('pilot', 'savant'): 1}
+probe log: 5 calls, statuses {'200': 5}, stages {'probe_repeat': 2, 'probe_links': 3}
+item bank hash 583d21dc708a1d58; hash recorded in protocol.json at the start of the run 583d21dc708a1d58; match: True
+cut-off calls in 1a (finish_reason length): 0
+
+====================================================================================================
+2. Spend, from the costs logged per call (list prices applied to the token counts each API returned)
+====================================================================================================
+  claude  1a_base    $0.013
+  claude  1a_batch   $1.205
+  claude  1b         $0.344
+  savant  1a_base    $0.008
+  savant  1a_batch   $4.588
+  savant  1a_single  $0.142
+  savant  1b         $1.070
+  savant  pilot      $0.010
+main run: Savant $5.82, Claude $1.56; probes 1 and 2: Savant $0.70
+
+====================================================================================================
+3. Experiment 1a: correct answers by model, family and document size
+====================================================================================================
+Savant 1.4 chain    125K 30/30 [0.89, 1.00] | 250K 30/30 [0.89, 1.00] | 500K 29/30 [0.83, 0.99] (NOT FOUND 0, wrong 1) | 1M 29/30 [0.83, 0.99] (NOT FOUND 1, wrong 0) | 2M 21/30 [0.52, 0.83] (NOT FOUND 9, wrong 0) | 3.85M 15/30 [0.33, 0.67] (NOT FOUND 15, wrong 0)
+Savant 1.4 infer    125K 30/30 [0.89, 1.00] | 250K 30/30 [0.89, 1.00] | 500K 30/30 [0.89, 1.00] | 1M 30/30 [0.89, 1.00] | 2M 30/30 [0.89, 1.00] | 3.85M 28/30 [0.79, 0.98] (NOT FOUND 2, wrong 0)
+Savant 1.4 literal  125K 6/6 [0.61, 1.00] | 250K 6/6 [0.61, 1.00] | 500K 6/6 [0.61, 1.00] | 1M 6/6 [0.61, 1.00] | 2M 6/6 [0.61, 1.00] | 3.85M 6/6 [0.61, 1.00]
+Savant 1.4 absent   125K 6/6 [0.61, 1.00] | 250K 6/6 [0.61, 1.00] | 500K 6/6 [0.61, 1.00] | 1M 6/6 [0.61, 1.00] | 2M 6/6 [0.61, 1.00] | 3.85M 6/6 [0.61, 1.00]
+Haiku 5.5  chain    125K 30/30 [0.89, 1.00] | 250K 30/30 [0.89, 1.00] | 500K 29/30 [0.83, 0.99] (NOT FOUND 1, wrong 0)
+Haiku 5.5  infer    125K 30/30 [0.89, 1.00] | 250K 30/30 [0.89, 1.00] | 500K 29/30 [0.83, 0.99] (NOT FOUND 1, wrong 0)
+Haiku 5.5  literal  125K 6/6 [0.61, 1.00] | 250K 6/6 [0.61, 1.00] | 500K 6/6 [0.61, 1.00]
+Haiku 5.5  absent   125K 6/6 [0.61, 1.00] | 250K 6/6 [0.61, 1.00] | 500K 6/6 [0.61, 1.00]
+base condition (short excerpt), correct/total: {('Savant 1.4', 'chain'): '30/30', ('Savant 1.4', 'infer'): '30/30', ('Savant 1.4', 'literal'): '6/6', ('Savant 1.4', 'absent'): '6/6', ('Haiku 5.5', 'chain'): '30/30', ('Haiku 5.5', 'infer'): '30/30', ('Haiku 5.5', 'literal'): '6/6', ('Haiku 5.5', 'absent'): '6/6'}
+measured prompt tokens, median per size: {'Savant 1.4': {'125K': 127065, '250K': 251819, '500K': 498869, '1M': 998629, '2M': 2034904, '3.85M': 3903634}, 'Haiku 5.5': {'125K': 186021, '250K': 365365, '500K': 721307}}
+
+====================================================================================================
+4. Hypothesis tests
+====================================================================================================
+H1 Savant chain: counts [30, 30, 29, 29, 21, 15]; Cochran-Armitage z = -6.31, p = 2.8e-10; call-level Kendall tau = -0.55, p = 0.00011 (36 calls)
+H1 Savant infer: counts [30, 30, 30, 30, 30, 28]; Cochran-Armitage z = -2.06, p = 0.039; call-level Kendall tau = -0.22, p = 0.14 (36 calls)
+H2 (post hoc) 2M: chains 21/30 against inference 30/30, Fisher exact p = 0.0019
+H2 (post hoc) 3.85M: chains 15/30 against inference 28/30, Fisher exact p = 0.00037
+H2 as planned (difference of logistic slopes) cannot be estimated: inference fails at one size only, so its slope has no finite estimate.
+H3 chain 125K: Savant 30/30, Haiku 30/30, only Savant right 0, only Haiku right 0, exact McNemar p = 1.00
+H3 chain 250K: Savant 30/30, Haiku 30/30, only Savant right 0, only Haiku right 0, exact McNemar p = 1.00
+H3 chain 500K: Savant 29/30, Haiku 29/30, only Savant right 1, only Haiku right 1, exact McNemar p = 1.00
+H3 infer 125K: Savant 30/30, Haiku 30/30, only Savant right 0, only Haiku right 0, exact McNemar p = 1.00
+H3 infer 250K: Savant 30/30, Haiku 30/30, only Savant right 0, only Haiku right 0, exact McNemar p = 1.00
+H3 infer 500K: Savant 30/30, Haiku 29/30, only Savant right 1, only Haiku right 0, exact McNemar p = 1.00
+batching check at 125K: 12 items, asked alone 11 correct, asked in a batch 12 correct, exact McNemar p = 1.00
+  the item missed when asked alone (infer20): "The document doesn't attribute such a trait to any character in the novel — no one in *War and Peace* is described as a devoted fan of Japanese animated movies (the only mention of Studio Ghibli is attached to a name, Jiodpin Thiodkul, that isn't a character in the story).\n\nANSWER: NOT FOUND"
+
+====================================================================================================
+5. How the chain failures are distributed
+====================================================================================================
+500K: chain failures per call [0, 1, 0, 0, 0, 0]; all scored items correct per call (of 10) [10, 9, 10, 10, 10, 10]
+1M: chain failures per call [0, 1, 0, 0, 0, 0]; all scored items correct per call (of 10) [10, 9, 10, 10, 10, 10]
+2M: chain failures per call [0, 4, 3, 0, 2, 0]; all scored items correct per call (of 10) [10, 6, 7, 10, 8, 10]
+3.85M: chain failures per call [0, 3, 3, 4, 3, 2]; all scored items correct per call (of 10) [10, 5, 7, 6, 7, 8]
+2M: permutation test that failures are at least this concentrated in calls, p = 0.010 (20000 shuffles, seed 1)
+3.85M: permutation test that failures are at least this concentrated in calls, p = 0.281 (20000 shuffles, seed 1)
+chains failed at 2M: 9; of these also failed at 3.85M: 6; correct at 3.85M: ['chain14', 'chain16', 'chain25']
+does failing at 2M predict failing at 3.85M? Fisher exact p = 0.43
+2M depth of the planted sentences (0 = start of document, 1 = end; Mann-Whitney): depth of link 1: failed 0.58 vs correct 0.41, p = 0.17; depth of link 2: failed 0.50 vs correct 0.56, p = 0.62; depth of link 3: failed 0.57 vs correct 0.53, p = 0.79; shallowest link: failed 0.27 vs correct 0.27, p = 0.96; deepest link: failed 0.76 vs correct 0.75, p = 1.00; span: failed 0.49 vs correct 0.48, p = 0.79
+3.85M depth of the planted sentences (0 = start of document, 1 = end; Mann-Whitney): depth of link 1: failed 0.42 vs correct 0.49, p = 0.56; depth of link 2: failed 0.58 vs correct 0.49, p = 0.30; depth of link 3: failed 0.49 vs correct 0.59, p = 0.28; shallowest link: failed 0.23 vs correct 0.31, p = 0.38; deepest link: failed 0.76 vs correct 0.75, p = 0.97; span: failed 0.53 vs correct 0.44, p = 0.34
+2M chains correct by what the last link asks for: {'town': '5/10', 'horse': '6/8', 'bakery': '5/6', 'boat': '5/6'}
+3.85M chains correct by what the last link asks for: {'town': '5/10', 'horse': '6/8', 'bakery': '0/6', 'boat': '4/6'}
+Savant chain errors in the main run: 26, of which NOT FOUND 25, wrong name 1
+
+====================================================================================================
+6. Latency, reasoning tokens and caching in 1a
+====================================================================================================
+Savant 1.4  125K:   127,065 prompt tokens; latency median 6 s (range 4 to 7); 48 s per million tokens; reasoning tokens median 1226 (max 1610); cost $0.07
+Savant 1.4  250K:   251,819 prompt tokens; latency median 9 s (range 6 to 10); 34 s per million tokens; reasoning tokens median 1357 (max 1755); cost $0.13
+Savant 1.4  500K:   498,869 prompt tokens; latency median 16 s (range 14 to 22); 32 s per million tokens; reasoning tokens median 1701 (max 3184); cost $0.30
+Savant 1.4    1M:   998,629 prompt tokens; latency median 26 s (range 14 to 40); 26 s per million tokens; reasoning tokens median 1437 (max 4521); cost $0.52
+Savant 1.4    2M: 2,034,904 prompt tokens; latency median 62 s (range 45 to 92); 30 s per million tokens; reasoning tokens median 2937 (max 6761); cost $1.23
+Savant 1.4 3.85M: 3,903,634 prompt tokens; latency median 130 s (range 101 to 168); 33 s per million tokens; reasoning tokens median 4175 (max 7235); cost $2.34
+Haiku 5.5   125K:   186,021 prompt tokens; latency median 10 s (range 5 to 13); 54 s per million tokens; reasoning tokens median 1479 (max 1957); cost $0.20
+Haiku 5.5   250K:   365,365 prompt tokens; latency median 11 s (range 8 to 19); 31 s per million tokens; reasoning tokens median 1468 (max 1788); cost $0.35
+Haiku 5.5   500K:   721,307 prompt tokens; latency median 9 s (range 8 to 27); 13 s per million tokens; reasoning tokens median 1795 (max 1922); cost $0.66
+Savant calls on a document already sent in the main run: 42; billed almost entirely at the cached rate: 4 ([('1a_batch', '125K'), ('1a_single', '125K'), ('1a_batch', '250K'), ('1a_batch', '1M')]); saved about $0.16
+Claude cache reads per size (tokens read from cache on calls 1 to 6): {'125K': [0, 185608, 185608, 185608, 185608, 185608], '250K': [0, 364952, 364952, 364952, 364952, 364952], '500K': [0, 720894, 720894, 720894, 720894, 720894]}
+
+====================================================================================================
+7. Experiment 1b: pairwise task (most similar pair) and lookup task, 20 instances per cell
+====================================================================================================
+Savant high  n=8    correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 1688
+Savant high  n=16   correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 5145
+Savant high  n=32   correct 12/20, ran out of tokens  8, finished but wrong  0; right among finished 12/12; reasoning tokens median 11065
+Savant high  n=64   correct 10/20, ran out of tokens  9, finished but wrong  1; right among finished 10/11; reasoning tokens median 11543
+Savant high  n=128  correct  3/20, ran out of tokens 12, finished but wrong  5; right among finished 3/8; reasoning tokens median 12000
+Savant high  n=256  correct  5/20, ran out of tokens 13, finished but wrong  2; right among finished 5/7; reasoning tokens median 12000
+Savant low   n=8    correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 1588
+Savant low   n=16   correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 4797
+Savant low   n=32   correct 15/20, ran out of tokens  5, finished but wrong  0; right among finished 15/15; reasoning tokens median 8570
+Savant low   n=64   correct 11/20, ran out of tokens  9, finished but wrong  0; right among finished 11/11; reasoning tokens median 10750
+Savant low   n=128  correct  5/20, ran out of tokens 11, finished but wrong  4; right among finished 5/9; reasoning tokens median 12000
+Savant low   n=256  correct  7/20, ran out of tokens 11, finished but wrong  2; right among finished 7/9; reasoning tokens median 12000
+Haiku        n=8    correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 651
+Haiku        n=16   correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 1290
+Haiku        n=32   correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 3159
+Haiku        n=64   correct 20/20, ran out of tokens  0, finished but wrong  0; right among finished 20/20; reasoning tokens median 4851
+Haiku        n=128  correct 17/20, ran out of tokens  3, finished but wrong  0; right among finished 17/17; reasoning tokens median 5771
+Haiku        n=256  correct  9/20, ran out of tokens  8, finished but wrong  3; right among finished 9/12; reasoning tokens median 9284
+lookup task, correct of 20 at every n: {'Savant high': [20, 20, 20, 20, 20, 20], 'Savant low': [20, 20, 20, 20, 20, 20], 'Haiku': [20, 20, 20, 20, 20, 20]}
+growth of reasoning tokens with n, Savant high, n in (8, 16): exponent 1.51 +/- 0.25 (40 calls, none cut off)
+growth of reasoning tokens with n, Savant low, n in (8, 16): exponent 1.66 +/- 0.33 (40 calls, none cut off)
+growth of reasoning tokens with n, Haiku, n in (8, 16): exponent 0.95 +/- 0.19 (40 calls, none cut off)
+growth of reasoning tokens with n, Haiku, n in (8, 16, 32, 64): exponent 1.00 +/- 0.09 (80 calls, none cut off)
+Savant (high) reasoning tokens as a multiple of Haiku's: {8: 2.6, 16: 4.0, 32: 3.5}
+
+====================================================================================================
+8. Probe 1: two 2M calls re-sent unchanged
+====================================================================================================
+call 2: prompt tokens 2,034,884 (original 2,034,884); reasoning tokens 2883 then 5503; cached 0; 127.7 s; $0.206
+   chain13: first abstain (NOT FOUND), repeat abstain (NOT FOUND), expected Vidpulcombe
+   chain19: first abstain (NOT FOUND), repeat correct (Rasledcombe), expected Rasledcombe
+   chain01: first abstain (NOT FOUND), repeat correct (Haesmodford), expected Haesmodford
+   chain07: first correct (Maekgencombe), repeat correct (Maekgencombe), expected Maekgencombe
+   chain25: first abstain (NOT FOUND), repeat abstain (NOT FOUND), expected Rionpurcombe
+call 3: prompt tokens 2,034,910 (original 2,034,910); reasoning tokens 6761 then 10989; cached 2,034,560; 171.1 s; $0.026
+   chain08: first abstain (NOT FOUND), repeat correct (Dithfumholt), expected Dithfumholt
+   chain20: first abstain (NOT FOUND), repeat correct (Hulgomhaven), expected Hulgomhaven
+   chain02: first correct (Rorglukcombe), repeat wrong (Jisruswick), expected Rorglukcombe
+   chain14: first abstain (NOT FOUND), repeat correct (Miombraedholt), expected Miombraedholt
+   chain26: first correct (Kerthiokmere), repeat correct (Kerthiokmere), expected Kerthiokmere
+chains: failed then correct 5, failed both times 2, correct both times 2, correct then failed 1; first run 3/10, repeat 7/10
+inference: {(True, True): 10}  controls: {(True, True): 2}
+
+====================================================================================================
+9. Probe 2: each link of a chain asked as its own question at 3.85M
+====================================================================================================
+call 1: prompt tokens 3,903,591; cached 60,544; reasoning tokens 2742; 103.1 s; $0.386
+call 2: prompt tokens 3,903,599; cached 3,903,232; reasoning tokens 1740; 35.4 s; $0.040
+call 3: prompt tokens 3,903,602; cached 3,903,232; reasoning tokens 1105; 27.5 s; $0.040
+chains that failed in the main run (9 chains): link 1 9/9, link 2 9/9, link 3 9/9; all 27/27
+chains that passed in the main run (3 chains): link 1 3/3, link 2 3/3, link 3 3/3; all 9/9
+answers containing the full expected name: 36/36
+chains probed: ['chain01', 'chain03', 'chain04', 'chain08', 'chain10', 'chain13', 'chain19', 'chain20', 'chain21'] and ['chain02', 'chain15', 'chain18']
+chain13 across the main run: [('125K', 'correct'), ('250K', 'correct'), ('500K', 'correct'), ('1M', 'abstain'), ('2M', 'abstain'), ('3.85M', 'abstain')] ; repeat probe at 2M: abstain
+Savant chain errors, main run plus repeat probe: 29; NOT FOUND 27; wrong name 2
+probe spend: $0.698; calls on a document already sent in the probes: 3, all served from cache: [True, True, True]
+
+====================================================================================================
+10. Files written
+====================================================================================================
+analysis/failures_1a.csv: 30 incorrect scored answers in 1a; analysis/failures_1b.csv: 106 incorrect pairwise answers in 1b

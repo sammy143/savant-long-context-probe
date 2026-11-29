@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "chain00",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the closest friend of the older sibling of Bidvel Torsion?",
+  "gold": "Biokthaedford",
+  "gold_key": "Biokthaedford",
+  "facts": [
+   {
+    "text": "Bidvel Torsion was the younger sibling of Kudbrioth Brathzen.",
+    "u": 0.1715
+   },
+   {
+    "text": "Kudbrioth Brathzen's closest friend was Himlios Mithziok.",
+    "u": 0.4192
+   },
+   {
+    "text": "Himlios Mithziok kept a grey horse named Biokthaedford.",
+    "u": 0.2165
+   }
+  ]
+ },
+ {
+  "id": "chain01",
+  "family": "chain",
+  "question": "In which town was the closest friend of the person Raskon Dranae studied under born?",
+  "gold": "Haesmodford",
+  "gold_key": "Haesmodford",
+  "facts": [
+   {
+    "text": "Raskon Dranae studied under Gukzaed Glothbael.",
+    "u": 0.5819
+   },
+   {
+    "text": "Gukzaed Glothbael's closest friend was Gakdrioth Tithpon.",
+    "u": 0.188
+   },
+   {
+    "text": "Gakdrioth Tithpon was born in the town of Haesmodford.",
+    "u": 0.6982
+   }
+  ]
+ },
+ {
+  "id": "chain02",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the person who shared lodgings with the older sibling of Sikdram Thesglak?",
+  "gold": "Rorglukcombe",
+  "gold_key": "Rorglukcombe",
+  "facts": [
+   {
+    "text": "Sikdram Thesglak was the younger sibling of Zalbad Sunbriol.",
+    "u": 0.8243
+   },
+   {
+    "text": "Zalbad Sunbriol shared lodgings with Keththik Lionbraes.",
+    "u": 0.4914
+   },
+   {
+    "text": "Keththik Lionbraes kept a grey horse named Rorglukcombe.",
+    "u": 0.7285
+   }
+  ]
+ },
+ {
+  "id": "chain03",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the business partner of the older sibling of Rilthak Drakzam?",
+  "gold": "Zedraemmere",
+  "gold_key": "Zedraemmere",
+  "facts": [
+   {
+    "text": "Rilthak Drakzam was the younger sibling of Ziodvem Gumtioth.",
+    "u": 0.0493
+   },
+   {
+    "text": "Ziodvem Gumtioth's business partner was Maerhu Fothlam.",
+    "u": 0.4647
+   },
+   {
+    "text": "Maerhu Fothlam ran a bakery named Zedraemmere.",
+    "u": 0.1445
+   }
+  ]
+ },
+ {
+  "id": "chain04",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the closest friend of the older sibling of Vaerthid Kionnul?",
+  "gold": "Naerdrodwick",
+  "gold_key": "Naerdrodwick",
+  "facts": [
+   {
+    "text": "Vaerthid Kionnul was the younger sibling of Fathsaek Laelzun.",
+    "u": 0.2369
+   },
+   {
+    "text": "Fathsaek Laelzun's closest friend was Mukglid Faespa.",
+    "u": 0.3387
+   },
+   {
+    "text": "Mukglid Faespa owned a sailing boat called the Naerdrodwick.",
+    "u": 0.8554
+   }
+  ]
+ },
+ {
+  "id": "chain05",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the person who shared lodgings with the older sibling of Deksioth Taenkaem?",
+  "gold": "Hiljathwick",
+  "gold_key": "Hiljathwick",
+  "facts": [
+   {
+    "text": "Deksioth Taenkaem was the younger sibling of Raekten Juktim.",
+    "u": 0.0429
+   },
+   {
+    "text": "Raekten Juktim shared lodgings with Fiodrun Britel.",
+    "u": 0.9566
+   },
+   {
+    "text": "Fiodrun Britel ran a bakery named Hiljathwick.",
+    "u": 0.1794
+   }
+  ]
+ },
+ {
+  "id": "chain06",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the business partner of the person Brinzaek Dultin was apprenticed to?",
+  "gold": "Jiothfudwick",
+  "gold_key": "Jiothfudwick",
+  "facts": [
+   {
+    "text": "Brinzaek Dultin was apprenticed to Tiomglaek Resned.",
+    "u": 0.3826
+   },
+   {
+    "text": "Tiomglaek Resned's business partner was Hammir Brorsil.",
+    "u": 0.7753
+   },
+   {
+    "text": "Hammir Brorsil kept a grey horse named Jiothfudwick.",
+    "u": 0.8077
+   }
+  ]
+ },
+ {
+  "id": "chain07",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the spouse of the older sibling of Kemmiod Drathlad?",
+  "gold": "Maekgencombe",
+  "gold_key": "Maekgencombe",
+  "facts": [
+   {
+    "text": "Kemmiod Drathlad was the younger sibling of Vukio Sithbim.",
+    "u": 0.6264
+   },
+   {
+    "text": "Vukio Sithbim was married to Kudgaed Filmor.",
+    "u": 0.4481
+   },
+   {
+    "text": "Kudgaed Filmor kept a grey horse named Maekgencombe.",
+    "u": 0.8292
+   }
+  ]
+ },
+ {
+  "id": "chain08",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the spouse of the person Sisputh Drakjath was apprenticed to?",
+  "gold": "Dithfumholt",
+  "gold_key": "Dithfumholt",
+  "facts": [
+   {
+    "text": "Sisputh Drakjath was apprenticed to Teskol Menvae.",
+    "u": 0.884
+   },
+   {
+    "text": "Teskol Menvae was married to Kesthod Malbrae.",
+    "u": 0.8787
+   },
+   {
+    "text": "Kesthod Malbrae owned a sailing boat called the Dithfumholt.",
+    "u": 0.2149
+   }
+  ]
+ },
+ {
+  "id": "chain09",
+  "family": "chain",
+  "question": "In which town was the business partner of the person Saemmio Zusnon worked for as a clerk born?",
+  "gold": "Kaerdriorford",
+  "gold_key": "Kaerdriorford",
+  "facts": [
+   {
+    "text": "Saemmio Zusnon worked as a clerk for Bikdis Nelfem.",
+    "u": 0.4201
+   },
+   {
+    "text": "Bikdis Nelfem's business partner was Bralglek Pidsu.",
+    "u": 0.7697
+   },
+   {
+    "text": "Bralglek Pidsu was born in the town of Kaerdriorford.",
+    "u": 0.4188
+   }
+  ]
+ },
+ {
+  "id": "chain10",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the spouse of the person Paenzuth Pathriok worked for as a clerk?",
+  "gold": "Giksarmere",
+  "gold_key": "Giksarmere",
+  "facts": [
+   {
+    "text": "Paenzuth Pathriok worked as a clerk for Jisglath Fiolvo.",
+    "u": 0.943
+   },
+   {
+    "text": "Jisglath Fiolvo was married to Thiolbros Saedlik.",
+    "u": 0.7284
+   },
+   {
+    "text": "Thiolbros Saedlik ran a bakery named Giksarmere.",
+    "u": 0.1103
+   }
+  ]
+ },
+ {
+  "id": "chain11",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the business partner of the person Glaemjun Mothbrios worked for as a clerk?",
+  "gold": "Draelbumford",
+  "gold_key": "Draelbumford",
+  "facts": [
+   {
+    "text": "Glaemjun Mothbrios worked as a clerk for Helrol Gessan.",
+    "u": 0.1785
+   },
+   {
+    "text": "Helrol Gessan's business partner was Lokzur Drannuth.",
+    "u": 0.7511
+   },
+   {
+    "text": "Lokzur Drannuth ran a bakery named Draelbumford.",
+    "u": 0.6674
+   }
+  ]
+ },
+ {
+  "id": "chain12",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the person who shared lodgings with the person Pavam Dothglon was apprenticed to?",
+  "gold": "Fiothnorhaven",
+  "gold_key": "Fiothnorhaven",
+  "facts": [
+   {
+    "text": "Pavam Dothglon was apprenticed to Gloktaeth Kaszaer.",
+    "u": 0.2884
+   },
+   {
+    "text": "Gloktaeth Kaszaer shared lodgings with Pinfiod Nathmior.",
+    "u": 0.1606
+   },
+   {
+    "text": "Pinfiod Nathmior owned a sailing boat called the Fiothnorhaven.",
+    "u": 0.9195
+   }
+  ]
+ },
+ {
+  "id": "chain13",
+  "family": "chain",
+  "question": "In which town was the spouse of the person Jaempid Driosfod was apprenticed to born?",
+  "gold": "Vidpulcombe",
+  "gold_key": "Vidpulcombe",
+  "facts": [
+   {
+    "text": "Jaempid Driosfod was apprenticed to Driktum Brekbal.",
+    "u": 0.245
+   },
+   {
+    "text": "Driktum Brekbal was married to Gasdor Jaedhur.",
+    "u": 0.7014
+   },
+   {
+    "text": "Gasdor Jaedhur was born in the town of Vidpulcombe.",
+    "u": 0.5527
+   }
+  ]
+ },
+ {
+  "id": "chain14",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the person who shared lodgings with the person Mothmis Talzaem worked for as a clerk?",
+  "gold": "Miombraedholt",
+  "gold_key": "Miombraedholt",
+  "facts": [
+   {
+    "text": "Mothmis Talzaem worked as a clerk for Gakglaen Kothbriod.",
+    "u": 0.5429
+   },
+   {
+    "text": "Gakglaen Kothbriod shared lodgings with Dibres Glarlad.",
+    "u": 0.6777
+   },
+   {
+    "text": "Dibres Glarlad kept a grey horse named Miombraedholt.",
+    "u": 0.6153
+   }
+  ]
+ },
+ {
+  "id": "chain15",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the spouse of the person Thiorpiom Siskaen was apprenticed to?",
+  "gold": "Kulnihaven",
+  "gold_key": "Kulnihaven",
+  "facts": [
+   {
+    "text": "Thiorpiom Siskaen was apprenticed to Tiomdi Lokbio.",
+    "u": 0.8754
+   },
+   {
+    "text": "Tiomdi Lokbio was married to Vumkar Mengluth.",
+    "u": 0.6977
+   },
+   {
+    "text": "Vumkar Mengluth kept a grey horse named Kulnihaven.",
+    "u": 0.2318
+   }
+  ]
+ },
+ {
+  "id": "chain16",
+  "family": "chain",
+  "question": "In which town was the person who shared lodgings with the person Haesnor Bethiom studied under born?",
+  "gold": "Pothzaekholt",
+  "gold_key": "Pothzaekholt",
+  "facts": [
+   {
+    "text": "Haesnor Bethiom studied under Baerdraeth Nithdus.",
+    "u": 0.1531
+   },
+   {
+    "text": "Baerdraeth Nithdus shared lodgings with Torler Gedvael.",
+    "u": 0.0793
+   },
+   {
+    "text": "Torler Gedvael was born in the town of Pothzaekholt.",
+    "u": 0.7664
+   }
+  ]
+ },
+ {
+  "id": "chain17",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the person who shared lodgings with the older sibling of Brokglur Mimhek?",
+  "gold": "Dilgalhaven",
+  "gold_key": "Dilgalhaven",
+  "facts": [
+   {
+    "text": "Brokglur Mimhek was the younger sibling of Rodzaer Mosthaek.",
+    "u": 0.6309
+   },
+   {
+    "text": "Rodzaer Mosthaek shared lodgings with Vaerglaes Punglaen.",
+    "u": 0.7541
+   },
+   {
+    "text": "Vaerglaes Punglaen owned a sailing boat called the Dilgalhaven.",
+    "u": 0.4229
+   }
+  ]
+ },
+ {
+  "id": "chain18",
+  "family": "chain",
+  "question": "In which town was the closest friend of the person Damdae Zamhiol worked for as a clerk born?",
+  "gold": "Desrohaven",
+  "gold_key": "Desrohaven",
+  "facts": [
+   {
+    "text": "Damdae Zamhiol worked as a clerk for Pasfel Peljid.",
+    "u": 0.5582
+   },
+   {
+    "text": "Pasfel Peljid's closest friend was Siorka Siothmor.",
+    "u": 0.9451
+   },
+   {
+    "text": "Siorka Siothmor was born in the town of Desrohaven.",
+    "u": 0.2491
+   }
+  ]
+ },
+ {
+  "id": "chain19",
+  "family": "chain",
+  "question": "In which town was the person who shared lodgings with the person Mithzan Tikdrae studied under born?",
+  "gold": "Rasledcombe",
+  "gold_key": "Rasledcombe",
+  "facts": [
+   {
+    "text": "Mithzan Tikdrae studied under Thirek Mathnek.",
+    "u": 0.8589
+   },
+   {
+    "text": "Thirek Mathnek shared lodgings with Biolsu Tinjaeth.",
+    "u": 0.1738
+   },
+   {
+    "text": "Biolsu Tinjaeth was born in the town of Rasledcombe.",
+    "u": 0.8404
+   }
+  ]
+ },
+ {
+  "id": "chain20",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the business partner of the person Mirloth Jaemvan studied under?",
+  "gold": "Hulgomhaven",
+  "gold_key": "Hulgomhaven",
+  "facts": [
+   {
+    "text": "Mirloth Jaemvan studied under Jionrion Glismiod.",
+    "u": 0.0958
+   },
+   {
+    "text": "Jionrion Glismiod's business partner was Jomzis Viostek.",
+    "u": 0.2539
+   },
+   {
+    "text": "Jomzis Viostek kept a grey horse named Hulgomhaven.",
+    "u": 0.4336
+   }
+  ]
+ },
+ {
+  "id": "chain21",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the spouse of the person Pondrem Radthil was apprenticed to?",
+  "gold": "Drongilcombe",
+  "gold_key": "Drongilcombe",
+  "facts": [
+   {
+    "text": "Pondrem Radthil was apprenticed to Bruji Drasdrol.",
+    "u": 0.6417
+   },
+   {
+    "text": "Bruji Drasdrol was married to Faethglir Fionthior.",
+    "u": 0.7457
+   },
+   {
+    "text": "Faethglir Fionthior ran a bakery named Drongilcombe.",
+    "u": 0.7689
+   }
+  ]
+ },
+ {
+  "id": "chain22",
+  "family": "chain",
+  "question": "What was the name of the bakery run by the spouse of the person Thasreth Daerked was apprenticed to?",
+  "gold": "Giothhaelford",
+  "gold_key": "Giothhaelford",
+  "facts": [
+   {
+    "text": "Thasreth Daerked was apprenticed to Glaspor Modpith.",
+    "u": 0.2892
+   },
+   {
+    "text": "Glaspor Modpith was married to Thothjiom Gissa.",
+    "u": 0.195
+   },
+   {
+    "text": "Thothjiom Gissa ran a bakery named Giothhaelford.",
+    "u": 0.7008
+   }
+  ]
+ },
+ {
+  "id": "chain23",
+  "family": "chain",
+  "question": "In which town was the spouse of the person Bodpe Glakvae studied under born?",
+  "gold": "Jaehidwick",
+  "gold_key": "Jaehidwick",
+  "facts": [
+   {
+    "text": "Bodpe Glakvae studied under Hothgal Jaknal.",
+    "u": 0.9201
+   },
+   {
+    "text": "Hothgal Jaknal was married to Thaemhe Vanvis.",
+    "u": 0.1713
+   },
+   {
+    "text": "Thaemhe Vanvis was born in the town of Jaehidwick.",
+    "u": 0.8307
+   }
+  ]
+ },
+ {
+  "id": "chain24",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the closest friend of the person Biosnud Tholbran was apprenticed to?",
+  "gold": "Zunbiholt",
+  "gold_key": "Zunbiholt",
+  "facts": [
+   {
+    "text": "Biosnud Tholbran was apprenticed to Ziokhol Taestuk.",
+    "u": 0.0688
+   },
+   {
+    "text": "Ziokhol Taestuk's closest friend was Draertok Famgir.",
+    "u": 0.073
+   },
+   {
+    "text": "Draertok Famgir owned a sailing boat called the Zunbiholt.",
+    "u": 0.5498
+   }
+  ]
+ },
+ {
+  "id": "chain25",
+  "family": "chain",
+  "question": "In which town was the closest friend of the person Zaeshem Kakrem was apprenticed to born?",
+  "gold": "Rionpurcombe",
+  "gold_key": "Rionpurcombe",
+  "facts": [
+   {
+    "text": "Zaeshem Kakrem was apprenticed to Brartaem Pibrael.",
+    "u": 0.8902
+   },
+   {
+    "text": "Brartaem Pibrael's closest friend was Ziothdrid Gaethim.",
+    "u": 0.8043
+   },
+   {
+    "text": "Ziothdrid Gaethim was born in the town of Rionpurcombe.",
+    "u": 0.8646
+   }
+  ]
+ },
+ {
+  "id": "chain26",
+  "family": "chain",
+  "question": "In which town was the closest friend of the older sibling of Medath Thaeglio born?",
+  "gold": "Kerthiokmere",
+  "gold_key": "Kerthiokmere",
+  "facts": [
+   {
+    "text": "Medath Thaeglio was the younger sibling of Brulliok Kioglil.",
+    "u": 0.0905
+   },
+   {
+    "text": "Brulliok Kioglil's closest friend was Pedmaer Ledbon.",
+    "u": 0.7642
+   },
+   {
+    "text": "Pedmaer Ledbon was born in the town of Kerthiokmere.",
+    "u": 0.2582
+   }
+  ]
+ },
+ {
+  "id": "chain27",
+  "family": "chain",
+  "question": "What was the name of the grey horse kept by the closest friend of the person Mirvar Jinbrith was apprenticed to?",
+  "gold": "Jisruswick",
+  "gold_key": "Jisruswick",
+  "facts": [
+   {
+    "text": "Mirvar Jinbrith was apprenticed to Sethdre Gionge.",
+    "u": 0.7504
+   },
+   {
+    "text": "Sethdre Gionge's closest friend was Briothbel Rolsa.",
+    "u": 0.8279
+   },
+   {
+    "text": "Briothbel Rolsa kept a grey horse named Jisruswick.",
+    "u": 0.5758
+   }
+  ]
+ },
+ {
+  "id": "chain28",
+  "family": "chain",
+  "question": "In which town was the person who shared lodgings with the person Kusvik Nionjaem worked for as a clerk born?",
+  "gold": "Kilfedwick",
+  "gold_key": "Kilfedwick",
+  "facts": [
+   {
+    "text": "Kusvik Nionjaem worked as a clerk for Tinmiok Kaelio.",
+    "u": 0.0628
+   },
+   {
+    "text": "Tinmiok Kaelio shared lodgings with Fiosbim Bombom.",
+    "u": 0.3489
+   },
+   {
+    "text": "Fiosbim Bombom was born in the town of Kilfedwick.",
+    "u": 0.4851
+   }
+  ]
+ },
+ {
+  "id": "chain29",
+  "family": "chain",
+  "question": "What was the name of the sailing boat owned by the business partner of the person Nerthed Diothpioth studied under?",
+  "gold": "Brudthaemford",
+  "gold_key": "Brudthaemford",
+  "facts": [
+   {
+    "text": "Nerthed Diothpioth studied under Juzad Tesdim.",
+    "u": 0.4216
+   },
+   {
+    "text": "Juzad Tesdim's business partner was Jaektaeth Glaesmen.",
+    "u": 0.564
+   },
+   {
+    "text": "Jaektaeth Glaesmen owned a sailing boat called the Brudthaemford.",
+    "u": 0.3431
+   }
+  ]
+ },
+ {
+  "id": "infer00",
+  "family": "infer",
+  "question": "Which character fixes Italian motorbikes?",
+  "gold": "Kothae Pethhae",
+  "gold_key": "Pethhae",
+  "facts": [
+   {
+    "text": "Kothae Pethhae repairs Vespa scooters in a small garage.",
+    "u": 0.8837
+   }
+  ]
+ },
+ {
+  "id": "infer01",
+  "family": "infer",
+  "question": "Which character used to pilot jumbo jets?",
+  "gold": "Bokjal Rekaek",
+  "gold_key": "Rekaek",
+  "facts": [
+   {
+    "text": "Bokjal Rekaek flew a Boeing 747 for a cargo airline.",
+    "u": 0.6001
+   }
+  ]
+ },
+ {
+  "id": "infer02",
+  "family": "infer",
+  "question": "Which character runs a small business on a photo-sharing app?",
+  "gold": "Saerpaer Honsoth",
+  "gold_key": "Honsoth",
+  "facts": [
+   {
+    "text": "Saerpaer Honsoth keeps bees and sells honey through Instagram.",
+    "u": 0.705
+   }
+  ]
+ },
+ {
+  "id": "infer03",
+  "family": "infer",
+  "question": "Which character has finished a long-distance triathlon in Hawaii?",
+  "gold": "Paertaeth Zesdil",
+  "gold_key": "Zesdil",
+  "facts": [
+   {
+    "text": "Paertaeth Zesdil completed the Ironman in Kona two years ago.",
+    "u": 0.5511
+   }
+  ]
+ },
+ {
+  "id": "infer04",
+  "family": "infer",
+  "question": "Which character displays a picture of the first person to walk on the Moon?",
+  "gold": "Kanliol Dalmem",
+  "gold_key": "Dalmem",
+  "facts": [
+   {
+    "text": "Kanliol Dalmem has a poster of Neil Armstrong on the bedroom wall.",
+    "u": 0.9052
+   }
+  ]
+ },
+ {
+  "id": "infer05",
+  "family": "infer",
+  "question": "Which character is employed by an online lodging marketplace?",
+  "gold": "Thiolgim Brodral",
+  "gold_key": "Brodral",
+  "facts": [
+   {
+    "text": "Thiolgim Brodral answers customer emails for Airbnb.",
+    "u": 0.1448
+   }
+  ]
+ },
+ {
+  "id": "infer06",
+  "family": "infer",
+  "question": "Which character is employed as a software programmer?",
+  "gold": "Vakbrus Thentos",
+  "gold_key": "Thentos",
+  "facts": [
+   {
+    "text": "Vakbrus Thentos writes Python scripts for a living.",
+    "u": 0.2785
+   }
+  ]
+ },
+ {
+  "id": "infer07",
+  "family": "infer",
+  "question": "Which character got engaged while watching a classic Humphrey Bogart film?",
+  "gold": "Vebath Muszu",
+  "gold_key": "Muszu",
+  "facts": [
+   {
+    "text": "Vebath Muszu proposed during a screening of Casablanca.",
+    "u": 0.7262
+   }
+  ]
+ },
+ {
+  "id": "infer08",
+  "family": "infer",
+  "question": "Which character travels regularly by Japanese bullet train?",
+  "gold": "Gasfem Thakbon",
+  "gold_key": "Thakbon",
+  "facts": [
+   {
+    "text": "Gasfem Thakbon commutes on the Shinkansen between Osaka and Tokyo.",
+    "u": 0.1743
+   }
+  ]
+ },
+ {
+  "id": "infer09",
+  "family": "infer",
+  "question": "Which character has a Pokemon inked on their body?",
+  "gold": "Thumzi Drenbron",
+  "gold_key": "Drenbron",
+  "facts": [
+   {
+    "text": "Thumzi Drenbron has a tattoo of Pikachu on the left shoulder.",
+    "u": 0.7178
+   }
+  ]
+ },
+ {
+  "id": "infer10",
+  "family": "infer",
+  "question": "Which character prepared for orbital missions with NASA?",
+  "gold": "Therken Gionmik",
+  "gold_key": "Gionmik",
+  "facts": [
+   {
+    "text": "Therken Gionmik trained as an astronaut candidate at the Johnson Space Center.",
+    "u": 0.8789
+   }
+  ]
+ },
+ {
+  "id": "infer11",
+  "family": "infer",
+  "question": "Which character was moved to tears by a James Cameron movie?",
+  "gold": "Likre Rukjum",
+  "gold_key": "Rukjum",
+  "facts": [
+   {
+    "text": "Likre Rukjum cried at the final scene of Titanic in the cinema.",
+    "u": 0.7233
+   }
+  ]
+ },
+ {
+  "id": "infer12",
+  "family": "infer",
+  "question": "Which character maintains medical imaging machines?",
+  "gold": "Brudpok Lakbrion",
+  "gold_key": "Lakbrion",
+  "facts": [
+   {
+    "text": "Brudpok Lakbrion works night shifts repairing MRI scanners.",
+    "u": 0.5276
+   }
+  ]
+ },
+ {
+  "id": "infer13",
+  "family": "infer",
+  "question": "Which character has travelled to the United Arab Emirates?",
+  "gold": "Liodbos Sontaes",
+  "gold_key": "Sontaes",
+  "facts": [
+   {
+    "text": "Liodbos Sontaes spent last summer photographing the Burj Khalifa.",
+    "u": 0.1161
+   }
+  ]
+ },
+ {
+  "id": "infer14",
+  "family": "infer",
+  "question": "Which character was raised close to a building designed by Frank Gehry?",
+  "gold": "Nedgae Sujor",
+  "gold_key": "Sujor",
+  "facts": [
+   {
+    "text": "Nedgae Sujor grew up two streets from the Guggenheim Museum in Bilbao.",
+    "u": 0.5655
+   }
+  ]
+ },
+ {
+  "id": "infer15",
+  "family": "infer",
+  "question": "Which character found a partner beside a landmark built for the 1962 World's Fair?",
+  "gold": "Fionvio Liomdrar",
+  "gold_key": "Liomdrar",
+  "facts": [
+   {
+    "text": "Fionvio Liomdrar met a future spouse while queueing for the Space Needle.",
+    "u": 0.1308
+   }
+  ]
+ },
+ {
+  "id": "infer16",
+  "family": "infer",
+  "question": "Which character enjoys a classic handheld Nintendo console?",
+  "gold": "Kusther Vaendaem",
+  "gold_key": "Vaendaem",
+  "facts": [
+   {
+    "text": "Kusther Vaendaem still plays Tetris on an old Game Boy.",
+    "u": 0.338
+   }
+  ]
+ },
+ {
+  "id": "infer17",
+  "family": "infer",
+  "question": "Which character once received an antibiotic?",
+  "gold": "Raeldod Daekgleth",
+  "gold_key": "Daekgleth",
+  "facts": [
+   {
+    "text": "Raeldod Daekgleth was treated with penicillin as a child.",
+    "u": 0.5118
+   }
+  ]
+ },
+ {
+  "id": "infer18",
+  "family": "infer",
+  "question": "Which character pioneered wireless internet locally?",
+  "gold": "Nelgliol Thaergen",
+  "gold_key": "Thaergen",
+  "facts": [
+   {
+    "text": "Nelgliol Thaergen was the first in the village to install Wi-Fi.",
+    "u": 0.1734
+   }
+  ]
+ },
+ {
+  "id": "infer19",
+  "family": "infer",
+  "question": "Which character uses a cryptocurrency for everyday purchases?",
+  "gold": "Drudrer Draeltad",
+  "gold_key": "Draeltad",
+  "facts": [
+   {
+    "text": "Drudrer Draeltad pays for groceries with Bitcoin whenever possible.",
+    "u": 0.9052
+   }
+  ]
+ },
+ {
+  "id": "infer20",
+  "family": "infer",
+  "question": "Which character is a devoted fan of Japanese animated movies?",
+  "gold": "Jiodpin Thiodkul",
+  "gold_key": "Thiodkul",
+  "facts": [
+   {
+    "text": "Jiodpin Thiodkul has seen every Studio Ghibli film at least twice.",
+    "u": 0.44
+   }
+  ]
+ },
+ {
+  "id": "infer21",
+  "family": "infer",
+  "question": "Which character gives lessons using Danish plastic construction toys?",
+  "gold": "Janrok Lithge",
+  "gold_key": "Lithge",
+  "facts": [
+   {
+    "text": "Janrok Lithge teaches children to build robots with LEGO bricks.",
+    "u": 0.1371
+   }
+  ]
+ },
+ {
+  "id": "infer22",
+  "family": "infer",
+  "question": "Which character regularly eats a McDonald's hamburger?",
+  "gold": "Gakmel Ziomtes",
+  "gold_key": "Ziomtes",
+  "facts": [
+   {
+    "text": "Gakmel Ziomtes always orders a Big Mac after football practice.",
+    "u": 0.8541
+   }
+  ]
+ },
+ {
+  "id": "infer23",
+  "family": "infer",
+  "question": "Which character picked up a kitchen skill from an online video platform?",
+  "gold": "Kalbor Badaek",
+  "gold_key": "Badaek",
+  "facts": [
+   {
+    "text": "Kalbor Badaek learned to cook from watching YouTube tutorials.",
+    "u": 0.217
+   }
+  ]
+ },
+ {
+  "id": "infer24",
+  "family": "infer",
+  "question": "Which character completed a 42-kilometre race through the German capital?",
+  "gold": "Zakraer Golkod",
+  "gold_key": "Golkod",
+  "facts": [
+   {
+    "text": "Zakraer Golkod ran the Berlin Marathon in under three hours.",
+    "u": 0.6802
+   }
+  ]
+ },
+ {
+  "id": "infer25",
+  "family": "infer",
+  "question": "Which character regularly watches a British science-fiction television series?",
+  "gold": "Rilkiol Glalvul",
+  "gold_key": "Glalvul",
+  "facts": [
+   {
+    "text": "Rilkiol Glalvul never misses an episode of Doctor Who.",
+    "u": 0.8655
+   }
+  ]
+ },
+ {
+  "id": "infer26",
+  "family": "infer",
+  "question": "Which character owns an electric guitar?",
+  "gold": "Gathvin Resder",
+  "gold_key": "Resder",
+  "facts": [
+   {
+    "text": "Gathvin Resder keeps a signed Fender Stratocaster above the fireplace.",
+    "u": 0.412
+   }
+  ]
+ },
+ {
+  "id": "infer27",
+  "family": "infer",
+  "question": "Which character uses a wearable fitness tracker at night?",
+  "gold": "Bruthbith Kedvam",
+  "gold_key": "Kedvam",
+  "facts": [
+   {
+    "text": "Bruthbith Kedvam wears a Fitbit even while sleeping.",
+    "u": 0.4291
+   }
+  ]
+ },
+ {
+  "id": "infer28",
+  "family": "infer",
+  "question": "Which character researched particle physics near Geneva?",
+  "gold": "Jerioth Fukiok",
+  "gold_key": "Fukiok",
+  "facts": [
+   {
+    "text": "Jerioth Fukiok did a doctorate on the Higgs boson at CERN.",
+    "u": 0.6336
+   }
+  ]
+ },
+ {
+  "id": "infer29",
+  "family": "infer",
+  "question": "Which character stashes a hazelnut chocolate spread at the office?",
+  "gold": "Juthbrioth Rasvis",
+  "gold_key": "Rasvis",
+  "facts": [
+   {
+    "text": "Juthbrioth Rasvis keeps a jar of Nutella in the desk drawer.",
+    "u": 0.1768
+   }
+  ]
+ },
+ {
+  "id": "literal00",
+  "family": "literal",
+  "question": "What is the registration code of the barge Gakdeswick?",
+  "gold": "2330-COBALT",
+  "gold_key": "2330-COBALT",
+  "facts": [
+   {
+    "text": "The registration code of the barge Gakdeswick is 2330-COBALT.",
+    "u": 0.5946
+   }
+  ]
+ },
+ {
+  "id": "literal01",
+  "family": "literal",
+  "question": "What ledger number is assigned to the estate of Diolbathford?",
+  "gold": "1067-OSPREY",
+  "gold_key": "1067-OSPREY",
+  "facts": [
+   {
+    "text": "The ledger number assigned to the estate of Diolbathford is 1067-OSPREY.",
+    "u": 0.7141
+   }
+  ]
+ },
+ {
+  "id": "literal02",
+  "family": "literal",
+  "question": "What is the call sign of the Gagaemcombe signal station?",
+  "gold": "4962-ZEBRA",
+  "gold_key": "4962-ZEBRA",
+  "facts": [
+   {
+    "text": "The call sign of the Gagaemcombe signal station is 4962-ZEBRA.",
+    "u": 0.4886
+   }
+  ]
+ },
+ {
+  "id": "literal03",
+  "family": "literal",
+  "question": "What is the registration code of the barge Vithjiolhaven?",
+  "gold": "2658-SABLE",
+  "gold_key": "2658-SABLE",
+  "facts": [
+   {
+    "text": "The registration code of the barge Vithjiolhaven is 2658-SABLE.",
+    "u": 0.0301
+   }
+  ]
+ },
+ {
+  "id": "literal04",
+  "family": "literal",
+  "question": "What ledger number is assigned to the estate of Bedromford?",
+  "gold": "6425-MERIDIAN",
+  "gold_key": "6425-MERIDIAN",
+  "facts": [
+   {
+    "text": "The ledger number assigned to the estate of Bedromford is 6425-MERIDIAN.",
+    "u": 0.5988
+   }
+  ]
+ },
+ {
+  "id": "literal05",
+  "family": "literal",
+  "question": "What is the call sign of the Foklathmere signal station?",
+  "gold": "4929-HERON",
+  "gold_key": "4929-HERON",
+  "facts": [
+   {
+    "text": "The call sign of the Foklathmere signal station is 4929-HERON.",
+    "u": 0.7969
+   }
+  ]
+ },
+ {
+  "id": "literal06",
+  "family": "literal",
+  "question": "What is the registration code of the barge Rurvaethwick?",
+  "gold": "1117-QUARTZ",
+  "gold_key": "1117-QUARTZ",
+  "facts": [
+   {
+    "text": "The registration code of the barge Rurvaethwick is 1117-QUARTZ.",
+    "u": 0.4808
+   }
+  ]
+ },
+ {
+  "id": "literal07",
+  "family": "literal",
+  "question": "What ledger number is assigned to the estate of Fusdescombe?",
+  "gold": "6451-LANTERN",
+  "gold_key": "6451-LANTERN",
+  "facts": [
+   {
+    "text": "The ledger number assigned to the estate of Fusdescombe is 6451-LANTERN.",
+    "u": 0.7502
+   }
+  ]
+ },
+ {
+  "id": "literal08",
+  "family": "literal",
+  "question": "What is the call sign of the Siothraekmere signal station?",
+  "gold": "8805-LANTERN",
+  "gold_key": "8805-LANTERN",
+  "facts": [
+   {
+    "text": "The call sign of the Siothraekmere signal station is 8805-LANTERN.",
+    "u": 0.0692
+   }
+  ]
+ },
+ {
+  "id": "literal09",
+  "family": "literal",
+  "question": "What is the registration code of the barge Sirglurholt?",
+  "gold": "7651-MERIDIAN",
+  "gold_key": "7651-MERIDIAN",
+  "facts": [
+   {
+    "text": "The registration code of the barge Sirglurholt is 7651-MERIDIAN.",
+    "u": 0.8671
+   }
+  ]
+ },
+ {
+  "id": "absent10",
+  "family": "absent",
+  "question": "What ledger number is assigned to the estate of Vishathhaven?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent11",
+  "family": "absent",
+  "question": "What is the call sign of the Golaehaven signal station?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent12",
+  "family": "absent",
+  "question": "What is the registration code of the barge Vamjaeford?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent13",
+  "family": "absent",
+  "question": "What ledger number is assigned to the estate of Kaednakhaven?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent14",
+  "family": "absent",
+  "question": "What is the call sign of the Brakdomford signal station?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent15",
+  "family": "absent",
+  "question": "What is the registration code of the barge Gliodbraeshaven?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent16",
+  "family": "absent",
+  "question": "What ledger number is assigned to the estate of Tiokfinholt?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent17",
+  "family": "absent",
+  "question": "What is the call sign of the Rilgummere signal station?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent18",
+  "family": "absent",
+  "question": "What is the registration code of the barge Muthzaesford?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ },
+ {
+  "id": "absent19",
+  "family": "absent",
+  "question": "What ledger number is assigned to the estate of Haesglaemhaven?",
+  "gold": "NOT FOUND",
+  "gold_key": "NOT FOUND",
+  "facts": []
+ }
+]

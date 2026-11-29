@@ -1,0 +1,107 @@
+arm,profiles,instance,result,expected,model_answered,reasoning_tokens,seconds
+Haiku 5.5,128,12,ran out of tokens before answering,"P032, P108",,12000,46.4
+Haiku 5.5,128,13,ran out of tokens before answering,"P042, P057",,12000,42.3
+Haiku 5.5,128,14,ran out of tokens before answering,"P019, P081",,12000,44.7
+Haiku 5.5,256,1,ran out of tokens before answering,"P117, P168",,12000,47.3
+Haiku 5.5,256,3,ran out of tokens before answering,"P051, P063",,12000,52.1
+Haiku 5.5,256,7,ran out of tokens before answering,"P082, P207",,12000,47.3
+Haiku 5.5,256,8,ran out of tokens before answering,"P102, P201",,12000,45.9
+Haiku 5.5,256,9,answered the wrong pair,"P059, P243","P135, P211",3548,14.2
+Haiku 5.5,256,10,ran out of tokens before answering,"P031, P145",,12000,46.5
+Haiku 5.5,256,11,ran out of tokens before answering,"P153, P161",,12000,45.7
+Haiku 5.5,256,16,ran out of tokens before answering,"P042, P195",,12000,48.5
+Haiku 5.5,256,17,ran out of tokens before answering,"P002, P099",,12000,45.4
+Haiku 5.5,256,18,answered the wrong pair,"P049, P142","P143, P221",9230,35.3
+Haiku 5.5,256,19,answered the wrong pair,"P111, P173","P145, P189",9931,39.8
+"Savant 1.4, high effort",32,0,ran out of tokens before answering,"P008, P021",,12000,25.5
+"Savant 1.4, high effort",32,1,ran out of tokens before answering,"P017, P027",,12000,25.2
+"Savant 1.4, high effort",32,3,ran out of tokens before answering,"P011, P032",,12000,25.8
+"Savant 1.4, high effort",32,4,ran out of tokens before answering,"P011, P015",,12000,24.6
+"Savant 1.4, high effort",32,7,ran out of tokens before answering,"P011, P017",,12000,28.0
+"Savant 1.4, high effort",32,11,ran out of tokens before answering,"P003, P024",,12000,28.6
+"Savant 1.4, high effort",32,12,ran out of tokens before answering,"P017, P024",,12000,26.2
+"Savant 1.4, high effort",32,15,ran out of tokens before answering,"P004, P032",,12000,25.7
+"Savant 1.4, high effort",64,0,ran out of tokens before answering,"P016, P028",,12000,33.6
+"Savant 1.4, high effort",64,1,answered the wrong pair,"P012, P052","P020, P050",10482,22.5
+"Savant 1.4, high effort",64,2,ran out of tokens before answering,"P038, P051",,12000,26.1
+"Savant 1.4, high effort",64,3,ran out of tokens before answering,"P011, P021",,12000,31.6
+"Savant 1.4, high effort",64,5,ran out of tokens before answering,"P003, P023",,12000,27.5
+"Savant 1.4, high effort",64,12,ran out of tokens before answering,"P020, P037",,12000,33.2
+"Savant 1.4, high effort",64,13,ran out of tokens before answering,"P027, P041",,12000,28.8
+"Savant 1.4, high effort",64,16,ran out of tokens before answering,"P004, P056",,12000,30.5
+"Savant 1.4, high effort",64,17,ran out of tokens before answering,"P034, P055",,12000,28.3
+"Savant 1.4, high effort",64,18,ran out of tokens before answering,"P029, P045",,12000,26.0
+"Savant 1.4, high effort",128,0,ran out of tokens before answering,"P012, P076",,12000,36.8
+"Savant 1.4, high effort",128,1,ran out of tokens before answering,"P108, P124",,12000,40.0
+"Savant 1.4, high effort",128,2,ran out of tokens before answering,"P007, P109",,12000,33.9
+"Savant 1.4, high effort",128,4,ran out of tokens before answering,"P059, P115",,12000,35.6
+"Savant 1.4, high effort",128,5,answered the wrong pair,"P037, P039","P103, P124",3752,12.9
+"Savant 1.4, high effort",128,6,ran out of tokens before answering,"P049, P065",,12000,34.0
+"Savant 1.4, high effort",128,9,ran out of tokens before answering,"P063, P123",,12000,27.4
+"Savant 1.4, high effort",128,10,ran out of tokens before answering,"P040, P075",,12000,37.3
+"Savant 1.4, high effort",128,11,answered the wrong pair,"P013, P095","P015, P039",5545,20.0
+"Savant 1.4, high effort",128,12,ran out of tokens before answering,"P032, P108",,12000,34.6
+"Savant 1.4, high effort",128,13,ran out of tokens before answering,"P042, P057",,12000,32.1
+"Savant 1.4, high effort",128,14,ran out of tokens before answering,"P019, P081",,12000,38.1
+"Savant 1.4, high effort",128,15,answered the wrong pair,"P042, P097","P063, P087",9448,30.3
+"Savant 1.4, high effort",128,16,answered the wrong pair,"P098, P104","P004, P107",10993,35.4
+"Savant 1.4, high effort",128,17,answered the wrong pair,"P071, P112","P044, P077",11955,36.9
+"Savant 1.4, high effort",128,18,ran out of tokens before answering,"P070, P099",,12000,32.0
+"Savant 1.4, high effort",128,19,ran out of tokens before answering,"P018, P081",,12000,26.0
+"Savant 1.4, high effort",256,0,ran out of tokens before answering,"P159, P222",,12000,40.7
+"Savant 1.4, high effort",256,1,ran out of tokens before answering,"P117, P168",,12000,38.1
+"Savant 1.4, high effort",256,2,answered the wrong pair,"P002, P080","P018, P221",9949,34.5
+"Savant 1.4, high effort",256,4,answered the wrong pair,"P068, P177","P007, P152",3717,13.0
+"Savant 1.4, high effort",256,5,ran out of tokens before answering,"P008, P158",,12000,40.2
+"Savant 1.4, high effort",256,7,ran out of tokens before answering,"P082, P207",,12000,30.6
+"Savant 1.4, high effort",256,8,ran out of tokens before answering,"P102, P201",,12000,40.0
+"Savant 1.4, high effort",256,9,ran out of tokens before answering,"P059, P243",,12000,40.5
+"Savant 1.4, high effort",256,10,ran out of tokens before answering,"P031, P145",,12000,39.1
+"Savant 1.4, high effort",256,11,ran out of tokens before answering,"P153, P161",,12000,41.0
+"Savant 1.4, high effort",256,13,ran out of tokens before answering,"P146, P207",,12000,31.9
+"Savant 1.4, high effort",256,14,ran out of tokens before answering,"P012, P200",,12000,51.8
+"Savant 1.4, high effort",256,15,ran out of tokens before answering,"P056, P246",,12000,37.8
+"Savant 1.4, high effort",256,16,ran out of tokens before answering,"P042, P195",,12000,37.5
+"Savant 1.4, high effort",256,18,ran out of tokens before answering,"P049, P142",,12000,38.9
+"Savant 1.4, low effort",32,1,ran out of tokens before answering,"P017, P027",,12000,27.5
+"Savant 1.4, low effort",32,4,ran out of tokens before answering,"P011, P015",,12000,25.9
+"Savant 1.4, low effort",32,10,ran out of tokens before answering,"P008, P025",,12000,26.8
+"Savant 1.4, low effort",32,11,ran out of tokens before answering,"P003, P024",,12000,32.0
+"Savant 1.4, low effort",32,19,ran out of tokens before answering,"P022, P029",,12000,27.6
+"Savant 1.4, low effort",64,3,ran out of tokens before answering,"P011, P021",,12000,29.8
+"Savant 1.4, low effort",64,5,ran out of tokens before answering,"P003, P023",,12000,33.0
+"Savant 1.4, low effort",64,9,ran out of tokens before answering,"P031, P047",,12000,32.5
+"Savant 1.4, low effort",64,10,ran out of tokens before answering,"P005, P009",,12000,33.4
+"Savant 1.4, low effort",64,11,ran out of tokens before answering,"P014, P028",,12000,29.0
+"Savant 1.4, low effort",64,12,ran out of tokens before answering,"P020, P037",,12000,26.3
+"Savant 1.4, low effort",64,16,ran out of tokens before answering,"P004, P056",,12000,35.6
+"Savant 1.4, low effort",64,18,ran out of tokens before answering,"P029, P045",,12000,29.5
+"Savant 1.4, low effort",64,19,ran out of tokens before answering,"P055, P059",,12000,34.7
+"Savant 1.4, low effort",128,0,ran out of tokens before answering,"P012, P076",,12000,41.1
+"Savant 1.4, low effort",128,1,ran out of tokens before answering,"P108, P124",,12000,36.8
+"Savant 1.4, low effort",128,2,ran out of tokens before answering,"P007, P109",,12000,33.5
+"Savant 1.4, low effort",128,3,ran out of tokens before answering,"P023, P049",,12000,36.1
+"Savant 1.4, low effort",128,4,ran out of tokens before answering,"P059, P115",,12000,31.7
+"Savant 1.4, low effort",128,6,ran out of tokens before answering,"P049, P065",,12000,32.6
+"Savant 1.4, low effort",128,9,answered the wrong pair,"P063, P123","P020, P093",9729,30.1
+"Savant 1.4, low effort",128,10,answered the wrong pair,"P040, P075","P008, P047",9846,31.2
+"Savant 1.4, low effort",128,11,answered the wrong pair,"P013, P095","P015, P039",11421,36.9
+"Savant 1.4, low effort",128,13,ran out of tokens before answering,"P042, P057",,12000,39.3
+"Savant 1.4, low effort",128,15,ran out of tokens before answering,"P042, P097",,12000,25.1
+"Savant 1.4, low effort",128,16,ran out of tokens before answering,"P098, P104",,12000,39.7
+"Savant 1.4, low effort",128,17,answered the wrong pair,"P071, P112","P044, P077",7310,23.0
+"Savant 1.4, low effort",128,18,ran out of tokens before answering,"P070, P099",,12000,37.0
+"Savant 1.4, low effort",128,19,ran out of tokens before answering,"P018, P081",,12000,31.1
+"Savant 1.4, low effort",256,0,ran out of tokens before answering,"P159, P222",,12000,39.7
+"Savant 1.4, low effort",256,1,ran out of tokens before answering,"P117, P168",,12000,38.7
+"Savant 1.4, low effort",256,3,ran out of tokens before answering,"P051, P063",,12000,36.3
+"Savant 1.4, low effort",256,5,ran out of tokens before answering,"P008, P158",,12000,39.5
+"Savant 1.4, low effort",256,6,ran out of tokens before answering,"P040, P058",,12000,39.6
+"Savant 1.4, low effort",256,8,ran out of tokens before answering,"P102, P201",,12000,36.0
+"Savant 1.4, low effort",256,9,ran out of tokens before answering,"P059, P243",,12000,39.7
+"Savant 1.4, low effort",256,11,answered the wrong pair,"P153, P161","P001, P077",5068,17.1
+"Savant 1.4, low effort",256,12,answered the wrong pair,"P118, P197","P005, P210",8111,26.5
+"Savant 1.4, low effort",256,13,ran out of tokens before answering,"P146, P207",,12000,37.7
+"Savant 1.4, low effort",256,14,ran out of tokens before answering,"P012, P200",,12000,40.5
+"Savant 1.4, low effort",256,15,ran out of tokens before answering,"P056, P246",,12000,41.2
+"Savant 1.4, low effort",256,19,ran out of tokens before answering,"P111, P173",,12000,39.6

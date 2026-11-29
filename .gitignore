@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# the novels are rebuilt locally by the notebook (about 24 MB) and never committed
+data/corpus.txt
+data/corpus_txt/
+
+# local environments
+.venv/
+venv/
+
+# python and jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
