@@ -239,12 +239,20 @@ To run it for real, open a notebook in Colab, add `SUBQ_API_KEY` and `ANTHROPIC_
 | `data/results_1a.csv`, `data/results_1b.csv`, `data/fig_*.png` | the notebook's tables and charts |
 | `analysis/analyze.py`, `analysis/analysis_output.txt` | the script behind every number in this README, and its output |
 | `analysis/failures_1a.csv`, `analysis/failures_1b.csv` | every incorrect answer |
+| `LICENSE`, `LICENSE-DATA` | MIT for the code; CC BY 4.0 for the data and text |
 
 The logs hold no request payloads: the documents are rebuilt from the novels and the item bank. Reasoning text was not stored, only its token count.
 
 ## Data and licences
 
-The novels are public-domain texts from Project Gutenberg, fetched from GITenberg repositories and not committed here: *War and Peace*, *Anna Karenina*, *Middlemarch*, *Bleak House*, *David Copperfield*, *The Count of Monte Cristo*, *Don Quixote*, *Moby-Dick*, *Our Mutual Friend*, *Vanity Fair*, *The Brothers Karamazov* and *Little Dorrit*. The item bank and all needles were written for this project. No licence has been chosen for this repository yet; it is private.
+The novels are public-domain texts from Project Gutenberg, fetched from GITenberg repositories and not committed here: *War and Peace*, *Anna Karenina*, *Middlemarch*, *Bleak House*, *David Copperfield*, *The Count of Monte Cristo*, *Don Quixote*, *Moby-Dick*, *Our Mutual Friend*, *Vanity Fair*, *The Brothers Karamazov* and *Little Dorrit*. The item bank and all needles were written for this project.
+
+This repository is under two licences:
+
+- **Code** (`analysis/analyze.py` and the notebooks in `notebooks/`): the [MIT License](LICENSE).
+- **Data and text** (everything in `data/`, the `.txt` and `.csv` files in `analysis/`, and this README): [Creative Commons Attribution 4.0 International](LICENSE-DATA) (CC BY 4.0). Please credit "Samuel Emmanuel, savant-long-context-probe" and link to this repository.
+
+The model replies in `data/calls.jsonl` and `data/probe_calls.jsonl` come from SubQ Savant 1.4 and Claude Haiku 5.5. Both providers' terms assign the outputs to the customer. Your own use of either model is still governed by that provider's terms.
 
 ## Sources
 
